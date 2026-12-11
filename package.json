@@ -36,7 +36,7 @@
         "joi": "^18.3.2",
         "jsonwebtoken": "^9.0.3",
         "migrate-mongo": "^14.0.7",
-        "mongoose": "^9.12.0",
+        "mongoose": "^9.13.4",
         "winston": "^3.19.0",
         "winston-mongodb": "^7.0.1"
     },
@@ -64,7 +64,7 @@
         "eslint": "^10.14.0",
         "globals": "^17.14.0",
         "jest": "^30.5.2",
-        "mongodb-memory-server": "^11.3.0",
+        "mongodb-memory-server": "^12.0.0",
         "supertest": "^7.3.1"
     }
 }
